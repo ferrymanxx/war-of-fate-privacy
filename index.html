@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>War of Fate 隐私政策</title>
+<meta name="description" content="War of Fate（PICO 头显平台游戏）隐私政策">
+<style>
+:root{color-scheme:light}
+body{margin:0;background:#fff;color:#111;font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+main{max-width:780px;margin:0 auto;padding:56px 24px 96px}
+h1{font-size:30px;line-height:1.35;margin:0 0 8px;letter-spacing:.01em}
+.sub{margin:0 0 40px;color:#666;font-size:14px}
+h2{font-size:21px;margin:44px 0 12px;padding-top:24px;border-top:1px solid #ececec}
+h3{font-size:17px;margin:26px 0 6px}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding-left:22px}
+li{margin:0 0 8px}
+a{color:#1a56db}
+table{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:14px}
+th,td{border:1px solid #e2e2e2;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f6f6f6;font-weight:600}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid #ececec;color:#666;font-size:13px}
+@media(max-width:760px){table{display:block;overflow-x:auto}th,td{min-width:100px;overflow-wrap:anywhere}}
+@media(max-width:520px){main{padding:36px 18px 72px}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<main>
+<h1>War of Fate 隐私政策</h1>
+<p class="sub">适用产品：War of Fate（PICO 头显平台）　生效日期：2026 年 12 月 8 日</p>
+<p>本隐私政策由葛宝欣（个人开发者，PICO 开发者平台的展示名为 HaveFun）制定。我们通过本政策说明 War of Fate（以下称“本游戏”或“本服务”）如何处理你的信息。请你先阅读并理解本政策，再决定是否使用本游戏。</p>
+<p>War of Fate 是一款在 PICO 头显上运行的桌面即时战略游戏：你可以在头显前的空间里翻格建营、派兵过桥，也可以捏合释放神技，或与同一局域网内的另一位玩家对战。本游戏没有账号体系，不要求注册，也不含广告、内购、排行榜和公开社交功能。</p>
+<h2>1. 我们收集的信息</h2>
+<h3>1.1 手势与视线数据</h3>
+<p>游戏用双手捏合抓取沙盘、投放神技，用视线高亮你正在看的候选格与按钮。为此，在你于系统设置中授权后，本游戏会通过 PICO 系统的能力实时获取以下数据：</p>
+<ul><li>手部追踪数据：手部位置、朝向、捏合与张掌状态，用于判断你对沙盘的抓取、拖拽与投放；</li><li>视线追踪数据：视线方向与注视点，用于高亮候选格和按钮，不包含眼部图像或眼部特征描述；</li><li>空间与环境感知数据：你所在空间的地面、平面与场景信息，用于把战场摆放在你面前并处理遮挡。</li></ul>
+<p>上述数据只在你佩戴使用本游戏时于设备本地实时处理，用于当帧的画面与操作判定，不会写入持久化存储，不会上传到我们的服务器，也不用于识别你的身份、不做行为画像。</p>
+<h3>1.2 局域网联机数据</h3>
+<p>当你与另一位玩家在同一 Wi-Fi 下联机对战时，本游戏会：</p>
+<ul><li>在本机注册并搜索一个局域网服务（服务类型 _tablewar._tcp），广播房间标识与对局通信端口，用于发现同房间的对手；</li><li>获取本机的局域网 IP 地址与子网信息，并只向同一子网内的对手发起连接，不向互联网发起请求；</li><li>在双方之间同步本局的操作指令、战局状态，以及你与队友神明的手部、头部姿态，用于在对方视野中还原你的手势和动作。</li></ul>
+<p>这部分数据只在你主动加入房间后产生，只在同一局域网内传输，不经过我们的服务器；退出房间或结束本局后不再传输。</p>
+<h3>1.3 本机运行记录</h3>
+<p>为便于自行排查卡顿与对局异常，本游戏会在应用私有目录内保存本局的运行记录：</p>
+<ul><li>对局快照、事件流水与结算台账，保存在应用内部存储目录；</li><li>逐帧耗时窗口记录，保存在应用专属的外部存储目录（Android/data 下的应用私有路径，其他应用不可读取）。</li></ul>
+<p>这些文件仅存于本机，不会上传，也不会与我们或任何第三方共享。你可以随时在系统设置中清除应用数据，或用卸载删除全部记录。</p>
+<h3>1.4 我们不收集的信息</h3>
+<p>本游戏不收集姓名、手机号、电子邮箱、身份证件、通讯录、精确地理位置、相册、麦克风录音、摄像头画面、广告标识符，也不读取剪贴板或其他应用的数据。</p>
+<h2>2. 权限情况</h2>
+<p>为提供上述功能，本游戏会申请如下权限。你可以在 PICO 系统设置的“应用与权限”中随时关闭，关闭后对应功能将不可用，其余功能不受影响。</p>
+<table><colgroup><col style="width:120px"><col style="width:120px"><col style="width:120px"></colgroup><thead><tr><th>权限名称</th><th>权限功能说明</th><th>使用场景或目的</th></tr></thead><tbody><tr><td>SPATIAL_DATA（空间数据）</td><td>获取设备提供的空间锚点、平面与场景感知结果</td><td>把战场摆放在你面前的空间中，处理地形与遮挡，使沙盘位置在空间中保持稳定</td></tr><tr><td>EYE_TRACKING（视线追踪）</td><td>获取经系统算法实时生成的视线方向数值</td><td>注视高亮候选格、按钮与神技目标，减少误触；不含眼部图像</td></tr><tr><td>HAND_TRACKING（手势追踪）</td><td>获取手部位置、朝向与捏合状态</td><td>捏合抓取沙盘、拖到指定位置、捏合投放神技</td></tr><tr><td>INTERNET（网络访问）</td><td>允许建立网络连接</td><td>仅用于同一局域网内的联机对战；不连接我们的服务器</td></tr><tr><td>ACCESS_NETWORK_STATE（网络状态）</td><td>读取当前网络连接类型与状态</td><td>判断 Wi-Fi 是否可用，联机时提示网络异常</td></tr></tbody></table>
+<h2>3. 信息的使用</h2>
+<p>我们只在本政策说明的目的和范围内使用上述信息：完成渲染与操作判定、维持沙盘在空间中的位置、在同一局域网内同步对战、以及在本机保留运行记录供你自行排查问题。</p>
+<p>我们不会将上述信息用于广告投放、用户画像、信用评估或任何与游戏功能无关的用途。若未来需要超出本政策范围使用，我们会在使用前以游戏内弹窗的方式重新告知并取得你的同意。</p>
+<h2>4. 共享、转让与公开披露</h2>
+<p>我们承诺不会主动共享或转让你的信息给任何第三方，也不会对外公开披露。以下两类情形属于功能本身的一部分，需要你知悉：</p>
+<ul><li>联机对战：你加入房间后，同房间的对手会收到你的操作指令和手部、头部姿态，这是双人同步所必需的；传输仅在局域网内完成，我们不参与、不留存。</li><li>系统能力调用：手势、视线与空间感知由 PICO 系统在设备端完成计算并把结果提供给本游戏，本游戏不向其回传任何内容，也无权访问原始图像。</li></ul>
+<p>如依法需要配合司法机关或监管部门的调取要求，我们会按法律规定的程序处理，并在法律允许的范围内告知你。</p>
+<h3>4.1 第三方 SDK</h3>
+<p>本游戏接入下列第三方提供的软件开发组件，仅用于实现对应的设备能力。该组件由 PICO 系统在设备端提供计算能力，不向开发者服务器回传数据，也不提供原始图像。</p>
+<table><colgroup><col style="width:120px"><col style="width:120px"><col style="width:120px"><col style="width:120px"><col style="width:120px"><col style="width:120px"></colgroup><thead><tr><th>产品名称</th><th>涉及个人信息</th><th>使用目的</th><th>使用场景</th><th>合作方</th><th>隐私政策</th></tr></thead><tbody><tr><td>PICO Spatial SDK（含 Sense、Tracking 模块）</td><td>手部追踪、视线追踪、空间与环境感知数据</td><td>提供手势、视线与空间感知能力</td><td>捏合抓取沙盘、注视高亮、把战场摆放在你的空间</td><td>海南创见未来科技有限公司（PICO）</td><td><a href="https://pico-interactive.com/cn/legal/privacy-policy" rel="noopener">PICO 隐私政策</a></td></tr></tbody></table>
+<h2>5. 信息的存储</h2>
+<p>本游戏不设服务器，也不做跨设备同步。你的手势、视线与空间感知数据只在设备内存中实时处理，不落盘。本机运行记录保存在设备本地，且仅保存在中华人民共和国境内。</p>
+<p>保存期限：对局快照、事件流水与结算台账按对局编号分别保存在本机，不会在开始新一局时自动删除历史对局；帧耗时日志滚动保留最近两份（每份上限约 256 KB），超出后最旧的一份被覆盖。你清除应用数据或卸载本游戏时，上述记录一并删除。由于本游戏不持有服务器端数据，删除后无法恢复。</p>
+<h2>6. 你的权利</h2>
+<p>在法律法规允许的范围内，你可以通过以下方式行使权利：</p>
+<ul><li>查阅与复制：本机运行记录位于应用私有目录，可通过开发者调试工具导出；</li><li>删除：在系统设置中清除应用数据，或卸载本游戏，即可删除全部本机记录与授权状态；</li><li>撤回授权：在系统设置的应用权限中关闭手势、视线或空间数据权限，关闭后对应功能停止读取；</li><li>解释说明：对本游戏如何处理信息有疑问，可通过下方渠道联系我们。</li></ul>
+<p>我们将在收到你的请求并核实身份后 15 个工作日内答复。</p>
+<h2>7. 未成年人保护</h2>
+<p>本游戏不含内购、广告与公开社交功能，也不收集年龄、姓名等信息。若你是不满 14 周岁的未成年人，请在父母或其他监护人的陪同下阅读本政策，并在取得监护人同意后使用本游戏。监护人如发现未成年人在未经同意的情况下使用，可联系我们协助处理。</p>
+<h2>8. 政策的变更</h2>
+<p>当游戏功能、权限范围或处理方式发生变化时，我们会更新本政策，并在游戏内以弹窗或显著提示的方式告知你；涉及处理目的、信息类型或共享对象的重要变更，会在生效前重新取得你的同意。</p>
+<h2>9. 联系我们</h2>
+<p>运营者：葛宝欣（个人开发者，平台展示名 HaveFun）<br>联系邮箱：ferryman.gbx@gmail.com<br>生效日期：2026年12月8日<br>最近更新：2026年12月8日</p>
+<p>如对本政策有任何意见、疑问或投诉，或认为你的个人信息权益受到侵害，可通过上述邮箱联系我们，我们会在 15 个工作日内答复。</p>
+<footer>本页面为 War of Fate 隐私政策的公开版本，内容与游戏内展示一致。</footer>
+</main>
+</body>
+</html>
